@@ -1,3 +1,9 @@
+import ProfileSVG from '@/components/ProfileSVG';
+
 export default function Home() {
-  return <div>test</div>;
+  return (
+    <div className='container flex min-h-screen w-full flex-col'>
+      <ProfileSVG />
+    </div>
+  );
 }
